@@ -75,6 +75,7 @@
 - [Qlik Self-Service Analytics](https://www.qlik.com/us/solutions/self-service-analytics) – Associative self-service BI.
 - [Metabase](https://www.metabase.com/) – User-friendly analytics for non-technical teams.
 - [Redash](https://redash.io/) – Query-based BI and dashboards.
+- [DataLumio](https://datalumio.co/) – Hosted AI data analyst: plain-English questions over spreadsheets, Google Sheets or read-only SQL databases return charts, dashboards and statistical tests.
 
 ## Open-Source BI
 
