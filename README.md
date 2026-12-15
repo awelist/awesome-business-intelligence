@@ -50,6 +50,7 @@
 - [Power BI Reports](https://learn.microsoft.com/power-bi/) – Reporting capabilities within Power BI.
 - [Mode Analytics](https://mode.com/) – Analytics platform combining SQL, notebooks, and BI.
 - [SAP BusinessObjects](https://www.sap.com/products/technology-platform/businessobjects.html) – Enterprise reporting and dashboarding suite.
+- [Hourplot for Google Sheets](https://addons.greatwork.company/sheets-calendar-hours?ref=awelist-awesome-business-intelligence) – Hourplot reads the calendars you pick and writes an hours report into your spreadsheet: hours by client, hourly rates and totals ready to invoice.
 
 ## Semantic Layers & Metrics
 
