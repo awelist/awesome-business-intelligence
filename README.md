@@ -67,6 +67,7 @@
 - [Tableau Embedded Analytics](https://www.tableau.com/embedded-analytics) – Embedding Tableau dashboards into products.
 - [Looker Embedded](https://cloud.google.com/looker/docs/embed-overview) – Embedded analytics using Looker.
 - [Apache Superset Embedded](https://superset.apache.org/) – Embedding open-source BI dashboards.
+- [FlashBoard](https://github.com/NexusFox88/FlashBoard) — Self-hosted analytics for embedding tenant-scoped dashboards in web applications.
 
 ## Self-Service BI
 
