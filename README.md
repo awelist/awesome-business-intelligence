@@ -42,6 +42,7 @@
 - [Qlik Sense](https://www.qlik.com/us/products/qlik-sense) – Associative analytics and BI engine.
 - [Sisense](https://www.sisense.com/) – BI platform focused on embedded analytics.
 - [MicroStrategy](https://www.microstrategy.com/) – Enterprise BI and analytics platform.
+- [Orkas](https://orkas.ai/use/data-analysis/) – Open-source, local-first desktop AI workspace for reviewing business data and producing analysis reports with coordinated agents.
 
 ## Dashboards & Reporting
 
