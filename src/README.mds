@@ -20,6 +20,7 @@ toc = auto
     | - [Qlik Sense](https://www.qlik.com/us/products/qlik-sense) – Associative analytics and BI engine.
     | - [Sisense](https://www.sisense.com/) – BI platform focused on embedded analytics.
     | - [MicroStrategy](https://www.microstrategy.com/) – Enterprise BI and analytics platform.
+    | - [CorpusIQ](https://www.corpusiq.io/) – AI-powered business intelligence layer connecting CRM, accounting, advertising, ecommerce, and other business systems to AI assistants through MCP, with pre-built analysis workflows and source-linked results.
   }
 
   section "Dashboards & Reporting" {
